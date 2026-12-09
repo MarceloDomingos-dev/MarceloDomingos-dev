@@ -20,12 +20,16 @@
   <a href="https://github.com/MarceloDomingos-dev/clicar-planos"><img src="./assets/projeto-clicar.svg?v=2" width="49%" alt="CliCar app — landing page dos planos do ERP automotivo"/></a>
 </p>
 <p align="center">
-  <a href="https://github.com/MarceloDomingos-dev/controle-financeiro"><img src="./assets/projeto-controle-financeiro.svg?v=2" width="49%" alt="Controle Financeiro — aplicativo de finanças pessoais"/></a>
-  <a href="https://github.com/MarceloDomingos-dev/NextStep"><img src="./assets/projeto-nextstep.svg?v=2" width="49%" alt="Next Step — site da minha empresa"/></a>
+  <a href="https://github.com/MarceloDomingos-dev/controle-financeiro"><img src="./assets/projeto-controle-financeiro.svg?v=3" width="49%" alt="Controle Financeiro — aplicativo de finanças pessoais com Open Finance"/></a>
+  <a href="https://github.com/MarceloDomingos-dev/NextStep"><img src="./assets/projeto-nextstep.svg?v=3" width="49%" alt="Next Step — site da empresa da qual sou sócio"/></a>
 </p>
 
 <p align="center">
-  <img src="./assets/tecnologias.svg" width="100%" alt="Tecnologias: Windows, Linux, Ubuntu, AWS, Python, MySQL, Git, GitHub, HTML5 e CSS"/>
+  <img src="./assets/titulo-tecnologias.svg" width="100%" alt="Tecnologias"/>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,aws,py,mysql,git,github,html,css&perline=10&theme=dark" alt="Windows, Linux, Ubuntu, AWS, Python, MySQL, Git, GitHub, HTML5 e CSS"/>
 </p>
 
 <p align="center">
