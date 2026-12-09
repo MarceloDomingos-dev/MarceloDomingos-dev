@@ -33,9 +33,10 @@
 </p>
 
 <p align="center">
-  <img src="./assets/habilidades.svg" width="100%" alt="Habilidades: sistemas, redes, hardware, segurança e IA generativa"/>
+  <img src="./assets/habilidades.svg?v=2" width="100%" alt="Habilidades: sistemas Windows e Linux; servidores Linux (web, SSH, FTP) e AWS EC2; redes, sub-redes IPv4 e cabeamento estruturado; hardware; segurança e LGPD; IA generativa"/>
 </p>
 
 <p align="center">
   <img src="./assets/rodape.svg" width="100%" alt=""/>
 </p>
+
