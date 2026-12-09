@@ -10,10 +10,8 @@ Estudante de tecnologia da informação em **Belo Horizonte, MG**, com foco em *
 ## Projetos em destaque
 
 - [EdgeHealth](https://github.com/MarceloDomingos-dev/EdgeHealth): sistema de monitoramento de dispositivos em rede, meu TCC (projeto em equipe)
-- [infraredes](https://github.com/MarceloDomingos-dev/infraredes): site de soluções em infraestrutura de redes
-- [dashboard-trabalho-persona6](https://github.com/MarceloDomingos-dev/dashboard-trabalho-persona6): dashboard em Streamlit com dados do IBGE
 - [controle-financeiro](https://github.com/MarceloDomingos-dev/controle-financeiro): aplicativo de controle financeiro pessoal
-- [analise_dados](https://github.com/MarceloDomingos-dev/analise_dados): análise de dados em Python
+- [NextStep](https://github.com/MarceloDomingos-dev/NextStep): site da Next Step, empresa da qual faço parte
 
 ## Habilidades
 
