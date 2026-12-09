@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="100" viewBox="0 0 1000 100" role="img" aria-label="Rodapé">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#121c36"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#fff" fill-opacity=".05"/></pattern>
+<style>
+.t{font:700 24px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#fff}
+.b{font:400 16px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#cbd5e1}
+.bb{font:600 16px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#fff}
+.s{font:400 14px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#94a3b8}
+.in{animation:in .7s ease-out both}
+.dr{stroke-dasharray:1000;animation:dr 1.6s ease-out both}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes dr{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
+
+</style></defs>
+<rect width="1000" height="100" rx="18" fill="url(#bg)"/><rect width="1000" height="100" rx="18" fill="url(#dots)"/>
+<line x1="48" y1="45" x2="952" y2="45" stroke="#5271ff" stroke-opacity=".3" stroke-width="1.5"/>
+<circle cx="48" cy="45" r="4" fill="#5271ff" fill-opacity=".7"/><circle cx="274" cy="45" r="4" fill="#5271ff" fill-opacity=".7"/><circle cx="500" cy="45" r="4" fill="#5271ff" fill-opacity=".7"/><circle cx="726" cy="45" r="4" fill="#5271ff" fill-opacity=".7"/><circle cx="952" cy="45" r="4" fill="#5271ff" fill-opacity=".7"/>
+<circle r="4" cy="45" fill="#a5b4fc"><animate attributeName="cx" values="48;952" dur="4s" repeatCount="indefinite"/></circle>
+<text x="500" y="80" text-anchor="middle" class="s">Infraestrutura · Segurança da Informação · Gestão · Dados</text>
+</svg>
